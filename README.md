@@ -1,4 +1,4 @@
-**中文** | [English summary](#english-summary)
+**中文** | [English](#english)
 
 <p align="center">
   <img src="banner.jpg" width="44%" alt="Google Antigravity从入门到上手 · 橙皮书封面" />
@@ -20,6 +20,8 @@ harness替你干了很多事，但有两件事它干不了：**说清楚你要�
 |------|------|------|
 | PDF（150页） | [**Google-Antigravity-Orange-Book-zh-v261207.pdf**](Google-Antigravity-Orange-Book-zh-v261207.pdf) | 12MB |
 | EPUB（微信读书优化版） | [**Google-Antigravity-Orange-Book-zh-v261207.epub**](Google-Antigravity-Orange-Book-zh-v261207.epub) | 12MB |
+| 英文版 PDF（170页） | [**Google-Antigravity-Orange-Book-en-v261208.pdf**](Google-Antigravity-Orange-Book-en-v261208.pdf) | 9.6MB |
+| 英文版 EPUB | [**Google-Antigravity-Orange-Book-en-v261208.epub**](Google-Antigravity-Orange-Book-en-v261208.epub) | 12MB |
 | 在线阅读（每章一页） | [huasheng.ai/orange-books/antigravity/read/](https://www.huasheng.ai/orange-books/antigravity/read/) | — |
 
 > 💡 PDF建议下载后阅读，GitHub在线预览可能无法完整渲染。
@@ -79,9 +81,54 @@ harness替你干了很多事，但有两件事它干不了：**说清楚你要�
   <img src="follow-qrcode.png" width="60%" alt="关注花叔" />
 </p>
 
-## English summary
+## English
 
-**Google Antigravity: A Hands-On Guide** (Chinese edition, v261207, Dec 7, 2026) — a 150-page practical guide to Google Antigravity, tested end to end on Antigravity App 2.38.0 and CLI 1.5.25. The book follows one small project, a balcony-plant website, from a one-line prompt to deployment on Firebase, Google Search Console and a weekly automated check. Its premise: the same model scores 12.8% in a minimal harness and 39.0% inside Antigravity (Google's figures), so the harness matters — yet two things stay with you: saying clearly what you want, and judging whether it got it right. A dedicated chapter covers migrating from Claude Code and Codex. Every factual claim is footnoted to a source with its check date. Chinese only for now.
+<p align="center">
+  <img src="banner-en.jpg" width="44%" alt="Google Antigravity: A Hands-On Guide · Orange Book cover" />
+</p>
+
+# Google Antigravity: A Hands-On Guide
+
+> Orange Book Series · by HuaShu · English edition v261208-en (December 8, 2026)
+
+The same model scores 12.8% in a minimal evaluation framework and 39.0% inside Antigravity (Google's figures). How much of a model's ability shows up depends heavily on the layer wrapped around it, which the industry calls the harness.
+
+The harness does a great deal for you, but there are two things it can't do: **say what you want, and judge whether it got it right.** This book teaches you to use Antigravity's agent toolkit, and to do those two things well.
+
+### Download
+
+| Format | File | Size |
+|------|------|------|
+| PDF (170 pages) | [**Google-Antigravity-Orange-Book-en-v261208.pdf**](Google-Antigravity-Orange-Book-en-v261208.pdf) | 9.6MB |
+| EPUB | [**Google-Antigravity-Orange-Book-en-v261208.epub**](Google-Antigravity-Orange-Book-en-v261208.epub) | 12MB |
+| Book page | [huasheng.ai/en/orange-books/antigravity/](https://www.huasheng.ai/en/orange-books/antigravity/) | — |
+
+> 💡 Download the PDF to read it; GitHub's preview may not render it fully.
+
+### What's inside
+
+| Part | Chapters |
+|------|------|
+| **Part One: Before You Start** | What it is: the layer around the model, called the harness · Signing up and keeping your account safe · Installing the app · Models, quota, and context |
+| **Part Two: Brief It** | Your first project: a web page from one sentence · Brief it properly: four elements, /plan, and /grill-me · Give it a map: AGENTS.md, rules, skills, and /learn |
+| **Part Three: Let Go** | Permissions, modes, and the sandbox · Let it finish in one go: /goal, /swarm, /teamwork, and /boost |
+| **Part Four: Check the Work** | Walkthroughs, Review, git, undo, and /browser · Hooks and plugins |
+| **Part Five: Ship It and Move In** | Deploy, submit to Google, and a weekly checkup · Coming from Claude Code or Codex |
+| **Appendices** | Command reference · Prices and quota · FAQ · Timeline · Glossary · Versions and errata · Facts and sources |
+
+- **One real project from zero to live.** A small "Balcony Plant Atlas" site goes from a one-line prompt to Firebase and Google Search Console. The real failures are left in, such as a first deploy that pushed the `.git` folder to the open web while the agent's final report never mentioned it.
+- **Every claim has a source.** Numbers and claims carry superscripts, and "Facts and Sources" at the back lists each one's source and the date it was checked. Where something rests on the docs alone and wasn't tested, the book says so.
+- **A chapter for Claude Code and Codex users**: what carries over, what changes, and which things share a name but don't mean the same thing.
+
+**About the screenshots:** the hands-on run was done in Chinese, so screenshots show Chinese prompts and replies, each followed by a "What the Chinese says" box in English. Prompts in the text are in English. Prices are U.S. prices; your country's may differ.
+
+Facts are current as of December 7 and 8, 2026. AI tools change fast, so check anything time-sensitive against your own account.
+
+### About the author
+
+**HuaShu (花叔)** · AI Native Coder · indie developer. Every product I've shipped was written by AI; I don't write code myself.
+
+- X: [@AlchainHust](https://x.com/AlchainHust) · YouTube: [@Alchain](https://www.youtube.com/@Alchain) · GitHub: [@alchaincyf](https://github.com/alchaincyf) · [huasheng.ai](https://www.huasheng.ai/en/)
 
 ## 协议
 
